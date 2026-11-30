@@ -169,7 +169,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-umbreon-ex-battle-deck-SYCM5E": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Umbreon ex Battle Deck",
   "obchod": "Najáda"
  },
@@ -229,7 +229,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-booster-bundle-B6A4GP": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "30th Celebration Booster Bundle",
   "obchod": "Najáda"
  },
@@ -259,7 +259,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-eevee-2-pack-blister-WXB2NG": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Eevee 2-Pack Blister",
   "obchod": "Najáda"
  },
@@ -269,7 +269,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-elite-trainer-box-DJ8BID": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "30th Celebration Elite Trainer Box",
   "obchod": "Najáda"
  },
@@ -645,7 +645,7 @@
  },
  "_den": "2026-11-30",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
   "obchod": "Najáda"
  },
@@ -680,7 +680,7 @@
   "obchod": "Kitstore"
  },
  "https://www.najada.games/en/product/30th-celebration-umbreon-ultra-premium-collection-BW7SZX": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "30th Celebration: Umbreon Ultra-Premium Collection",
   "obchod": "Najáda"
  },
@@ -695,12 +695,12 @@
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/d1d4d0d1-df0d-4cae-ae1d-b2153ee30c31": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mew",
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/95645e62-3d1a-470a-b3ea-243aab4e7a9e": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mewtwo",
   "obchod": "Černý rytíř"
  },
@@ -758,5 +758,10 @@
   "stav": "pripravuje",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Binder Collection",
   "obchod": "Xzone"
+ },
+ "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster-japanese": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Booster (Japanese)",
+  "obchod": "Kitstore"
  }
 }
