@@ -84,7 +84,7 @@
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/e7d0ab2a-587e-435c-b207-d863c7fb330e": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Battle Deck - Espeon ex",
   "obchod": "Černý rytíř"
  },
@@ -259,7 +259,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-eevee-2-pack-blister-WXB2NG": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "30th Celebration: Eevee 2-Pack Blister",
   "obchod": "Najáda"
  },
@@ -645,12 +645,12 @@
  },
  "_den": "2026-11-30",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-ditto-premium-collection-XZS4Z3": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "30th Celebration: Ditto Premium Collection",
   "obchod": "Najáda"
  },
@@ -695,7 +695,7 @@
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/d1d4d0d1-df0d-4cae-ae1d-b2153ee30c31": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mew",
   "obchod": "Černý rytíř"
  },
