@@ -99,7 +99,7 @@
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/aece689d-2854-4091-a86e-414f39bb3390": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Booster",
   "obchod": "Černý rytíř"
  },
@@ -144,7 +144,7 @@
   "obchod": "Kitstore"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster-bundle-kopie": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box",
   "obchod": "Kitstore"
  },
@@ -269,7 +269,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-elite-trainer-box-DJ8BID": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "30th Celebration Elite Trainer Box",
   "obchod": "Najáda"
  },
@@ -643,7 +643,7 @@
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor",
   "obchod": "Xzone"
  },
- "_den": "2026-12-02",
+ "_den": "2026-12-03",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
   "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
@@ -695,12 +695,12 @@
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/d1d4d0d1-df0d-4cae-ae1d-b2153ee30c31": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mew",
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/95645e62-3d1a-470a-b3ea-243aab4e7a9e": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mewtwo",
   "obchod": "Černý rytíř"
  },
