@@ -139,12 +139,12 @@
   "obchod": "Černý rytíř"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-dream-painting-pikachu-figure-blind-box-chinese": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Dream Painting Pikachu Figure Blind Box (Chinese)",
   "obchod": "Kitstore"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster-bundle-kopie": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box",
   "obchod": "Kitstore"
  },
@@ -274,7 +274,7 @@
   "obchod": "Najáda"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ditto-premium-collection/": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Nekonečno"
  },
@@ -324,7 +324,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-binder-collection/": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
   "obchod": "Nekonečno"
  },
@@ -414,7 +414,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration-ditto-premium-collection/": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Realmerch"
  },
@@ -670,7 +670,7 @@
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-ultrapremium-collection-night": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Ultra-Premium Collection - Night",
   "obchod": "Xzone"
  },
@@ -695,12 +695,12 @@
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/d1d4d0d1-df0d-4cae-ae1d-b2153ee30c31": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mew",
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/95645e62-3d1a-470a-b3ea-243aab4e7a9e": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon - 30th Celebration Figure Collection - Mewtwo",
   "obchod": "Černý rytíř"
  },
@@ -720,7 +720,7 @@
   "obchod": "Černý rytíř"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-ultra-premium-collection-day": {
-  "stav": "pripravuje",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Ultra Premium Collection - Day",
   "obchod": "Kitstore"
  },
@@ -750,12 +750,12 @@
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-ditto-premium-collection": {
-  "stav": "pripravuje",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Ditto Premium Collection",
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-binder-collection": {
-  "stav": "pripravuje",
+  "stav": "skladem",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Binder Collection",
   "obchod": "Xzone"
  },
@@ -773,5 +773,20 @@
   "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection (5146)",
   "obchod": "CDMC"
+ },
+ "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-binder-collection": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
+  "obchod": "Kitstore"
+ },
+ "https://www.vesely-drak.cz/produkty/pokemon-gx-box/20333-pokemon-30th-celebration-greninja-ex-box-2-jakost/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon 30th Celebration Greninja ex Box - 2. jakost",
+  "obchod": "Veselý drak"
+ },
+ "https://www.vesely-drak.cz/produkty/specialni-sety/20338-pokemon-30th-celebration-ditto-premium-collection-2-jakost/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon 30th Celebration Ditto Premium Collection - 2. jakost",
+  "obchod": "Veselý drak"
  }
 }
