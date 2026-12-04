@@ -643,7 +643,7 @@
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor",
   "obchod": "Xzone"
  },
- "_den": "2026-12-04",
+ "_den": "2026-12-05",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
   "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
@@ -787,6 +787,11 @@
  "https://www.vesely-drak.cz/produkty/specialni-sety/20338-pokemon-30th-celebration-ditto-premium-collection-2-jakost/": {
   "stav": "nedostupne",
   "nazev": "Pokémon 30th Celebration Ditto Premium Collection - 2. jakost",
+  "obchod": "Veselý drak"
+ },
+ "https://www.vesely-drak.cz/produkty/specialni-sety/20339-pokemon-30th-celebration-mew-figure-collection-2-jakost/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon 30th Celebration Mew Figure Collection - 2. jakost",
   "obchod": "Veselý drak"
  }
 }
