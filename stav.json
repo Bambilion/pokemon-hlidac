@@ -74,7 +74,7 @@
   "obchod": "Cardstore"
  },
  "https://www.cdmc.cz/boostery/pokemon-tcg--30th-celebration-booster/": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Booster (5566)",
   "obchod": "CDMC"
  },
@@ -89,7 +89,7 @@
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/8ed7532d-254b-4d9b-839b-a63bd5b11ba9": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Battle Deck - Umbreon ex",
   "obchod": "Černý rytíř"
  },
@@ -109,7 +109,7 @@
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/47517394-b620-4713-8389-ce5779d94441": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon - 30th Celebration Elite Trainer Box",
   "obchod": "Černý rytíř"
  },
@@ -643,7 +643,7 @@
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor",
   "obchod": "Xzone"
  },
- "_den": "2026-12-03",
+ "_den": "2026-12-04",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
   "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
@@ -763,5 +763,15 @@
   "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Booster (Japanese)",
   "obchod": "Kitstore"
+ },
+ "https://www.cdmc.cz/premiove-kolekce/pokemon-tcg--30th-celebration-ditto-premium-collection/": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection (7423)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/premiove-kolekce/pokemon-tcg--30th-celebration-binder-collection/": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Binder Collection (5146)",
+  "obchod": "CDMC"
  }
 }
