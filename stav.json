@@ -244,7 +244,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-binder-collection-IB2I7E": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "30th Celebration Binder Collection",
   "obchod": "Najáda"
  },
@@ -750,7 +750,7 @@
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-ditto-premium-collection": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Ditto Premium Collection",
   "obchod": "Xzone"
  },
@@ -792,6 +792,11 @@
  "https://www.vesely-drak.cz/produkty/specialni-sety/20339-pokemon-30th-celebration-mew-figure-collection-2-jakost/": {
   "stav": "nedostupne",
   "nazev": "Pokémon 30th Celebration Mew Figure Collection - 2. jakost",
+  "obchod": "Veselý drak"
+ },
+ "https://www.vesely-drak.cz/produkty/pokemon-gx-box/20359-pokemon-30th-celebration-sylveon-ex-box-2-jakost/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon 30th Celebration Sylveon ex Box - 2. jakost",
   "obchod": "Veselý drak"
  }
 }
