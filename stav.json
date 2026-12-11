@@ -79,8 +79,8 @@
   "obchod": "CDMC"
  },
  "https://www.cdmc.cz/premiove-kolekce/pokemon-tcg--30th-celebration-poster-collection/": {
-  "stav": "skladem",
-  "nazev": "Pokémon TCG: 30th Celebration Poster Collection (7218)",
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Poster Collection (7218) (P)",
   "obchod": "CDMC"
  },
  "https://cernyrytir.cz/merch/detail/e7d0ab2a-587e-435c-b207-d863c7fb330e": {
@@ -274,12 +274,12 @@
   "obchod": "Najáda"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ditto-premium-collection/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-figure-collection-mew/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Figure Collection - Mew",
   "obchod": "Nekonečno"
  },
@@ -299,7 +299,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ultra-premium-collection-day/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Ultra Premium Collection - Day",
   "obchod": "Nekonečno"
  },
@@ -309,7 +309,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-japan-30th-celebration-booster-pack/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG Japan: 30th Celebration Booster Pack",
   "obchod": "Nekonečno"
  },
@@ -324,7 +324,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-binder-collection/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
   "obchod": "Nekonečno"
  },
@@ -832,6 +832,41 @@
  "https://www.vesely-drak.cz/produkty/specialni-sety/19145-pokemon-30th-celebration-battle-deck-umbreon-ex/": {
   "stav": "nedostupne",
   "nazev": "Pokémon 30th Celebration Battle Deck - Umbreon ex",
+  "obchod": "Veselý drak"
+ },
+ "https://www.cdmc.cz/booster-bundle/pokemon-tcg--30th-celebration-booster-bundle--8849/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon TCG: 30th Celebration Booster Bundle (8849) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/tiny--plechovky/pokemon-tcg--30th-celebration-day-and-night-mini-tin--6273/": {
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Day and Night Mini Tin (6273) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/blistery/pokemon-tcg--30th-celebration-tech-sticker-collection-lucario-2/": {
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Tech Sticker Collection - Lucario 2 (4965) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/premiove-kolekce/pokemon-tcg--30th-celebration-greninja-ex-box-1/": {
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Greninja ex Box (7157) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/premiove-kolekce/pokemon-tcg--30th-celebration-sylveon-ex-box-2/": {
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Sylveon ex Box (7096) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/blistery/pokemon-tcg--30th-celebration-tech-sticker-collection-alolan-exeggutor-1/": {
+  "stav": "neznamo",
+  "nazev": "Pokémon TCG: 30th Celebration Tech Sticker Collection - Alolan Exeggutor 1 (4965) (P)",
+  "obchod": "CDMC"
+ },
+ "https://www.vesely-drak.cz/produkty/specialni-sety/19144-pokemon-30th-celebration-battle-deck-espeon-ex/": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon 30th Celebration Battle Deck - Espeon ex",
   "obchod": "Veselý drak"
  }
 }
