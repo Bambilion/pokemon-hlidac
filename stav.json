@@ -274,12 +274,12 @@
   "obchod": "Najáda"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ditto-premium-collection/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-figure-collection-mew/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Figure Collection - Mew",
   "obchod": "Nekonečno"
  },
@@ -299,7 +299,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ultra-premium-collection-day/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Ultra Premium Collection - Day",
   "obchod": "Nekonečno"
  },
@@ -309,7 +309,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-japan-30th-celebration-booster-pack/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG Japan: 30th Celebration Booster Pack",
   "obchod": "Nekonečno"
  },
@@ -324,7 +324,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-binder-collection/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
   "obchod": "Nekonečno"
  },
@@ -643,7 +643,7 @@
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor",
   "obchod": "Xzone"
  },
- "_den": "2026-12-11",
+ "_den": "2026-12-12",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
   "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
@@ -755,7 +755,7 @@
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-binder-collection": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Binder Collection",
   "obchod": "Xzone"
  },
