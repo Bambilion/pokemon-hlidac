@@ -3,11 +3,11 @@
   "https://www.alza.cz/search.htm?exps=30th%20Celebration": 2,
   "https://www.najada.games/en/pokemon/30th-celebration": 0,
   "https://www.smarty.cz/Vyhledavani?query=Pok%C3%A9mon+TCG+30th+Celebration": 2,
-  "https://www.cardstore.cz/30-vyroci-pokemon-karet/": 1,
-  "https://www.cdmc.cz/30th-celebration/": 1,
+  "https://www.cardstore.cz/30-vyroci-pokemon-karet/": 0,
+  "https://www.cdmc.cz/30th-celebration/": 0,
   "https://www.nekonecno.sk/pokemon-30th-celebration/": 0,
-  "https://www.realmerch.store/30th-celebration/": 1,
-  "https://www.vesely-drak.cz/produkty/30-vyroci-pokemon/": 1
+  "https://www.realmerch.store/30th-celebration/": 0,
+  "https://www.vesely-drak.cz/produkty/30-vyroci-pokemon/": 0
  },
  "https://www.cardstore.cz/pokemon-tcg--30th-celebration-booster/": {
   "stav": "neznamo",
@@ -165,7 +165,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-mewtwo-figure-collection-S5SWBS": {
-  "stav": "neznamo",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Mewtwo Figure Collection",
   "obchod": "Najáda"
  },
@@ -245,7 +245,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-binder-collection-IB2I7E": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "30th Celebration Binder Collection",
   "obchod": "Najáda"
  },
@@ -275,7 +275,7 @@
   "obchod": "Najáda"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ditto-premium-collection/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Nekonečno"
  },
@@ -325,7 +325,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-binder-collection/": {
-  "stav": "skladem",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
   "obchod": "Nekonečno"
  },
@@ -651,7 +651,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-ditto-premium-collection-XZS4Z3": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "30th Celebration: Ditto Premium Collection",
   "obchod": "Najáda"
  },
@@ -731,7 +731,7 @@
   "obchod": "Kitstore"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Booster",
   "obchod": "Kitstore"
  },
