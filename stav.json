@@ -635,23 +635,23 @@
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
-  "stav": "pripravuje",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Lucario",
   "obchod": "Xzone"
  },
  "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
-  "stav": "pripravuje",
+  "stav": "nedostupne",
   "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor",
   "obchod": "Xzone"
  },
- "_den": "2026-12-14",
+ "_den": "2026-12-15",
  "https://www.najada.games/en/product/30th-celebration-espeon-ultra-premium-collection-FOUPGG": {
   "stav": "neznamo",
   "nazev": "30th Celebration: Espeon Ultra-Premium Collection",
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-ditto-premium-collection-XZS4Z3": {
-  "stav": "neznamo",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Ditto Premium Collection",
   "obchod": "Najáda"
  },
@@ -731,7 +731,7 @@
   "obchod": "Kitstore"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Booster",
   "obchod": "Kitstore"
  },
@@ -841,7 +841,7 @@
   "obchod": "CDMC"
  },
  "https://www.cdmc.cz/tiny--plechovky/pokemon-tcg--30th-celebration-day-and-night-mini-tin--6273/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Day and Night Mini Tin (6273) (P)",
   "obchod": "CDMC"
  },
@@ -869,5 +869,40 @@
   "stav": "nedostupne",
   "nazev": "Pokémon 30th Celebration Battle Deck - Espeon ex",
   "obchod": "Veselý drak"
+ },
+ "https://www.cdmc.cz/elite-trainer-boxy/pokemon-tcg--30th-celebration-etb-krabicka--mince--kostky--karty-energii-a-karta-nidorina--5002/": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration ETB Krabička, mince, kostky, karty energií a karta Nidorina (5002)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/elite-trainer-boxy/pokemon-tcg--30th-celebration-obaly-na-karty--5000/": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Obaly na karty (5000)",
+  "obchod": "CDMC"
+ },
+ "https://www.cdmc.cz/elite-trainer-boxy/pokemon-tcg--30th-celebration-player--s-guide--5001/": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Player´s Guide (5001)",
+  "obchod": "CDMC"
+ },
+ "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-elite-trainer-box-english": {
+  "stav": "nedostupne",
+  "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box (English)",
+  "obchod": "Kitstore"
+ },
+ "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-elite-trainer-box": {
+  "stav": "skladem",
+  "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box (US)",
+  "obchod": "Kitstore"
+ },
+ "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-sylveon-ex-box": {
+  "stav": "nedostupne",
+  "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Sylveon ex Box",
+  "obchod": "Xzone"
+ },
+ "https://www.xzone.cz/karetni-hra-pokemon-tcg-30th-celebration-greninja-ex-box": {
+  "stav": "nedostupne",
+  "nazev": "Karetní hra Pokémon TCG: 30th Celebration - Greninja ex Box",
+  "obchod": "Xzone"
  }
 }
