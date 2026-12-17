@@ -110,7 +110,7 @@
   "obchod": "Černý rytíř"
  },
  "https://cernyrytir.cz/merch/detail/47517394-b620-4713-8389-ce5779d94441": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "Pokémon - 30th Celebration Elite Trainer Box",
   "obchod": "Černý rytíř"
  },
@@ -390,7 +390,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration-poster-collection/": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Poster Collection",
   "obchod": "Realmerch"
  },
@@ -405,7 +405,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration-binder-collection/": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Binder Collection",
   "obchod": "Realmerch"
  },
@@ -415,7 +415,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration-ditto-premium-collection/": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Realmerch"
  },
