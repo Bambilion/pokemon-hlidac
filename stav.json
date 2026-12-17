@@ -160,7 +160,7 @@
   "obchod": "Kitstore"
  },
  "https://www.najada.games/en/product/30th-celebration-mew-figure-collection-PPOLNY": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Mew Figure Collection",
   "obchod": "Najáda"
  },
@@ -300,12 +300,12 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ultra-premium-collection-day/": {
-  "stav": "neznamo",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Ultra Premium Collection - Day",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ultra-premium-collection-night/": {
-  "stav": "neznamo",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Ultra Premium Collection - Night",
   "obchod": "Nekonečno"
  },
