@@ -170,7 +170,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-umbreon-ex-battle-deck-SYCM5E": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Celebration: Umbreon ex Battle Deck",
   "obchod": "Najáda"
  },
@@ -275,7 +275,7 @@
   "obchod": "Najáda"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-ditto-premium-collection/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
   "obchod": "Nekonečno"
  },
@@ -295,7 +295,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-tech-sticker-collection/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Tech Sticker Collection",
   "obchod": "Nekonečno"
  },
@@ -310,7 +310,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-japan-30th-celebration-booster-pack/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG Japan: 30th Celebration Booster Pack",
   "obchod": "Nekonečno"
  },
@@ -350,7 +350,7 @@
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-mini-tin/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Mini Tin",
   "obchod": "Nekonečno"
  },
@@ -395,7 +395,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration---sberatelske-album--bez-boosteru/": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration – sběratelské album (bez boosterů)",
   "obchod": "Realmerch"
  },
@@ -430,7 +430,7 @@
   "obchod": "Realmerch"
  },
  "https://www.realmerch.store/pokemon-tcg--30th-celebration-mini-tin---1-nahodny-motiv/": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Mini Tin",
   "obchod": "Realmerch"
  },
@@ -806,7 +806,7 @@
   "obchod": "Černý rytíř"
  },
  "https://www.najada.games/en/product/30th-anniversary-celebration-original-partner-card-set-vol3-chinese-1AVVE3": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Anniversary Celebration: Original Partner Card Set Vol.3 (Chinese)",
   "obchod": "Najáda"
  },
@@ -816,7 +816,7 @@
   "obchod": "Najáda"
  },
  "https://www.najada.games/en/product/30th-celebration-booster-box-japanese-5I32JS": {
-  "stav": "skladem",
+  "stav": "nedostupne",
   "nazev": "30th Celebration Booster Box (Japanese)",
   "obchod": "Najáda"
  },
@@ -951,17 +951,17 @@
   "obchod": "Černý rytíř"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-booster-bundle-us-ver/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Booster Bundle US ver.",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-elite-trainer-box-us-ver/": {
-  "stav": "neznamo",
+  "stav": "nedostupne",
   "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box US ver.",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-greninja-sylveon-ex-box/": {
-  "stav": "neznamo",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Greninja/Sylveon ex Box",
   "obchod": "Nekonečno"
  }
