@@ -761,7 +761,7 @@
   "obchod": "Xzone"
  },
  "https://www.kitstore.cz/p/pokemon-tcg-30th-celebration-booster-japanese": {
-  "stav": "nedostupne",
+  "stav": "skladem",
   "nazev": "Pokémon TCG: 30th Celebration Booster (Japanese)",
   "obchod": "Kitstore"
  },
@@ -951,17 +951,17 @@
   "obchod": "Černý rytíř"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-booster-bundle-us-ver/": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Booster Bundle US ver.",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-elite-trainer-box-us-ver/": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Elite Trainer Box US ver.",
   "obchod": "Nekonečno"
  },
  "https://www.nekonecno.sk/pokemon-tcg-30th-celebration-greninja-sylveon-ex-box/": {
-  "stav": "nedostupne",
+  "stav": "neznamo",
   "nazev": "Pokémon TCG: 30th Celebration Greninja/Sylveon ex Box",
   "obchod": "Nekonečno"
  }
